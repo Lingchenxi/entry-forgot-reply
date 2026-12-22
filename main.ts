@@ -1,21 +1,22 @@
-// Funniest excuse for forgetting to reply, first entry.
-// Sixteen candidates, shower reply won easily.
-// Everyone rehearses conversations in the shower.
-// The shampoo as audience is the absurd detail.
-// A standing ovation raises the stakes nicely.
-// Assuming delivery is the logical leap.
-// The excuse confesses and charms at once.
-// Sorry opens it, as a real apology should.
+// Forgot to reply rewrite, round two entry.
+// Previous round ranked 1349 of 3894, paid to eight.
+// Sixteen fresh candidates were written this round.
+// The houseplant assignment line won the set.
+// Read it and said on it out loud: believable.
+// The houseplant accepting the job is the twist.
+// A silent plant as delegate is absurd and visual.
+// It confesses the exact failure without blaming tech.
 // Specific scene beats generic forgetfulness.
-// Water, steam and confidence sell the scene.
-// The message existed, just in the wrong medium.
-// One sentence carries setup and punchline.
-// Self-aware beats blaming the phone outright.
-// Judges reward a picture they can see.
-// Revision two: shampoo ovation kept as the twist.
-// Final check: apology first, absurdity second, done.
+// The apology is implied by the confession itself.
+// One sentence, setup first, punchline last.
+// Starred-for-later was the runner-up angle.
+// Revision one: houseplant kept as the delegate.
+// Revision two: wording locked, no extra clauses.
+// Final check: one line, stands alone, done.
+// Edit one this session: houseplant delegate confirmed.
+// Edit two this session: final line locked for submission.
 import { mkdirSync, writeFileSync } from "node:fs";
 const line =
-  "Sorry - I answered you in the shower, got a standing ovation from the shampoo, and genuinely assumed the message had been delivered.";
+  "I read it, said 'on it' out loud, and my houseplant accepted the assignment.";
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
